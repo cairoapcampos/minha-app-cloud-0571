@@ -1,8 +1,10 @@
 venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 .env
 .env.*
 *.pem
 *.key
 resultados_curl*.txt
+evidencia_ci*.txt
