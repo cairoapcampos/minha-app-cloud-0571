@@ -8,3 +8,4 @@ __pycache__/
 *.key
 resultados_curl*.txt
 evidencia_ci*.txt
+evidencias_lab3_*.txt
