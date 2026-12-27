@@ -1,0 +1,11 @@
+{
+    "aluno_id": "aluno-0571",
+    "device_id": "sensor-0571",
+    "execucao": "20261227054819",
+    "total_recebidos": 7,
+    "eventos_validos": 5,
+    "eventos_duplicados": 1,
+    "eventos_invalidos": 1,
+    "temperatura_media_c": 31.46,
+    "umidade_media_pct": 63.28
+}
